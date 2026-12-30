@@ -1,1 +1,7 @@
 *.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+*.tfvars.json
+*.swp
+*.swo
